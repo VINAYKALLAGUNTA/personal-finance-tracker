@@ -1,4 +1,4 @@
-# 🚀 Antigravity Finance Tracker
+# 🚀 Personal Finance Tracker
 
 A premium, full-stack personal finance application built with the **MERN** stack (MongoDB, Express, React, Node.js). Track your income, manage expenses, set monthly budgets, and visualize your financial health with beautiful analytics.
 
@@ -86,4 +86,3 @@ npm run dev
 MIT License - feel free to use this project for your own learning or development!
 
 ---
-*Created with ❤️ by Antigravity*
